@@ -45,7 +45,7 @@ def delete_expense():
 
 def main():
    while True:
-     print("\n===== SUIVI DES DEPENSES =====")
+     print("\n===== PERSONAL BUDGET MANAGER =====")
      print("1. Ajouter une depense")
      print("2. Afficher les depenses")
      print("3. Afficher le total")
@@ -82,7 +82,7 @@ def show_average():
     
 def main():
    while True:
-    print("\n===== SUIVI DES DEPENSES =====")
+    print("\n===== PERSONAL BUDGET MANAGER =====")
     print("1. Ajouter une depense")
     print("2. Afficher les depenses")
     print("3. Afficher le total")
