@@ -45,28 +45,28 @@ def delete_expense():
 
 def main():
    while True:
-     print("\n===== SMART EXPENSE TRACKER =====")
-     print("1. Ajouter une depense")
-     print("2. Afficher les depenses")
-     print("3. Afficher le total")
-     print("4. Quitter")
-     print("5. Delete an expense")
-     print("6. Show average")
-     choice = input("Votre choix : ")
-     if choice == "1":
+    print("\n===== SMART PERSONAL EXPENSE TRACKER =====")
+    print("1. Ajouter une depense")
+    print("2. Afficher les depenses")
+    print("3. Afficher le total")
+    print("4. Quitter")
+    print("5. Delete an expense")
+    print("6. Show average")
+    choice = input("Votre choix : ")
+    if choice == "1":
        add_expense()
-     elif choice == "2":
+    elif choice == "2":
         show_expenses()
-     elif choice == "3":
+    elif choice == "3":
        show_total()
-     elif choice == "4":
+    elif choice == "4":
        print("Au revoir !")
        break
-     elif choice == "5":
+    elif choice == "5":
        delete_expense()
-     elif choice == "6":
+    elif choice == "6":
         show_average()
-     else:
+    else:
       print("Choix invalide.")
 if __name__ == "__main__":
     main()
@@ -82,7 +82,7 @@ def show_average():
     
 def main():
    while True:
-    print("\n===== SMART EXPENSE TRACKER =====")
+    print("\n===== SMART PERSONAL EXPENSE TRACKER =====")
     print("1. Ajouter une depense")
     print("2. Afficher les depenses")
     print("3. Afficher le total")
